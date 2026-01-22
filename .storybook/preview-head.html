@@ -1,0 +1,18 @@
+<!-- Google Fonts - Inter and Open Sans -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* Ensure theme tokens are applied to the preview */
+  html {
+    font-family: var(--font-body, Inter, system-ui, sans-serif);
+  }
+
+  /* Default to brand-a if no theme is set */
+  html:not([data-theme]) {
+    --font-body: Inter, system-ui, sans-serif;
+    --font-heading: Inter, system-ui, sans-serif;
+    --surface-colour-page: #faf9f5;
+  }
+</style>
